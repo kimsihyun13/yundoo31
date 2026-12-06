@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>연두 관리자 로그인</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-card">
+      <img class="login-avatar" src="/static/yeondu_avatar.png" alt="연두 그림">
+      <div class="eyebrow">YEONDU CONTROL ROOM</div>
+      <h1>연두 관리자 로그인</h1>
+      <p class="muted">대시보드 비밀번호를 입력해 줘.</p>
+      <form method="post" action="/login" class="login-form">
+        <label for="password">관리자 비밀번호</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" minlength="12" required autofocus>
+        <button class="primary-button full-width" type="submit">대시보드 열기 <span>→</span></button>
+      </form>
+      <p class="tiny-note">이 페이지는 연두를 운영하는 관리자만 사용해야 해.</p>
+    </section>
+  </main>
+</body>
+</html>
